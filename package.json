@@ -4,7 +4,7 @@
   "description": "",
   "main": "run-tfjs-model.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node -e \"console.log('No tests specified')\""
   },
   "keywords": [],
   "author": "",
@@ -13,5 +13,8 @@
     "@codait/max-vis": "^0.3.0",
     "@tensorflow-models/coco-ssd": "^2.2.3",
     "@tensorflow/tfjs-node": "^4.17.0"
+  },
+  "engines": {
+    "node": ">=26.0.0"
   }
 }
